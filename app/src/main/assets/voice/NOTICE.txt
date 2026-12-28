@@ -1,0 +1,19 @@
+Hourchord Android Built-in Offline Speech Recognition Notices
+=============================================================
+
+1. sherpa-onnx (v2.0.3, Android static-link ONNX Runtime AAR)
+   Upstream: https://github.com/k2-fsa/sherpa-onnx
+   License:  Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+2. SenseVoiceSmall (int8 ONNX export by k2-fsa/sherpa-onnx)
+   Upstream: https://github.com/FunAudioLLM/SenseVoice
+   Export:   https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
+             (sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17)
+   License:  FunASR Model Open Source License Agreement v1.1 (see SenseVoice-LICENSE.md)
+   SenseVoiceSmall by FunAudioLLM / FunASR, Alibaba Group.
+   https://huggingface.co/FunAudioLLM/SenseVoiceSmall
+   https://github.com/QwenAudio/SenseVoice/blob/main/MODEL_LICENSE.md
+
+3. Silero VAD (silero_vad.int8.onnx)
+   Upstream: https://github.com/snakers4/silero-vad
+   License:  MIT License (https://opensource.org/licenses/MIT)

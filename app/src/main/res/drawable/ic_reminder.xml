@@ -1,0 +1,7 @@
+<!-- Generated from Lucide 1.84.0 by tools/generate-app-icons.mjs. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M10.268 21C10.6253 21.6188 11.2855 21.9999 12 21.9999C12.7145 21.9999 13.3747 21.6188 13.732 21M3.262 15.326C2.9951 15.6185 2.926 16.041 3.0857 16.4034C3.2455 16.7658 3.604 16.9997 4 17C9.3333 17 14.6667 17 20 17C20.396 17.0001 20.7547 16.7666 20.9149 16.4045C21.0751 16.0424 21.0065 15.6199 20.74 15.327C19.41 13.956 18 12.499 18 8C18 4.6863 15.3137 2 12 2C8.6863 2 6 4.6863 6 8C6 12.499 4.589 13.956 3.262 15.326" android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>
