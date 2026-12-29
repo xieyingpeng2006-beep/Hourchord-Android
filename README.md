@@ -8,12 +8,32 @@
 
 <p align="center">
   <a href="https://github.com/xieyingpeng2006-beep/Hourchord-Android/releases/download/v0.33.47-beta.1/Hourchord_0.33.47-beta.1_android.apk">下载测试版 APK</a> ·
+  <a href="#preview">界面预览</a> ·
   <a href="#try">第一次使用</a> ·
   <a href="#privacy">权限与备份</a> ·
   <a href="https://github.com/xieyingpeng2006-beep/Hourchord-Desktop">Windows 与 macOS 版</a>
 </p>
 
 临时约好明天的会议，打开助手说一句「明天下午三点加一个项目评审，提前十分钟提醒」。手机在本机把语音转成文字，你可以核对日期和提醒时间，再确认写入。平时也能用时弦看今天的安排、记账、写日记、整理音乐。常用记录保存在手机上。
+
+<a id="preview"></a>
+## 界面预览
+
+**示例场景 · 筹备一场夏日摄影展**
+
+以下截图来自安卓公开测试版，在独立模拟器中运行。昵称、日程、待办和账目均为模拟数据。点击图片可查看原图。
+
+| 今日首页 | 24 小时时间表 | 助手简报 |
+| :---: | :---: | :---: |
+| [![今日首页，鲸鱼娘与小满的早间简报](docs/screenshots/today.png)](docs/screenshots/today.png) | [![24 小时时间表，布展、校样和骑行的时间段](docs/screenshots/timeline.png)](docs/screenshots/timeline.png) | [![本机助手根据示例日程与待办生成今日简报](docs/screenshots/assistant.png)](docs/screenshots/assistant.png) |
+
+上午 10 点半讨论布展，下午 2 点校对画册。打开时间表可以查看两件事之间的空档，点「今日简报」也能直接读到本机助手整理的安排。
+
+| 月历 | 今日清单 | 月度预算 |
+| :---: | :---: | :---: |
+| [![月历，标出有安排的日期](docs/screenshots/calendar.png)](docs/screenshots/calendar.png) | [![今日清单，查看日程、时间和地点](docs/screenshots/todos.png)](docs/screenshots/todos.png) | [![资金页，查看预算余额和支出分类](docs/screenshots/finance.png)](docs/screenshots/finance.png) |
+
+月历用圆点标出有安排的日期。切到清单查看时间、地点和待办，或在「资金」里查看本月的预算余额与支出分类。
 
 ## 下载与安装
 
